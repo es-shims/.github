@@ -10,6 +10,8 @@ on:
         required: true
         description: 'JSON array of repository names'
 
+cache-mode: none
+
 jobs:
   process-chunk:
     runs-on: ubuntu-latest
